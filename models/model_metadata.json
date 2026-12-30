@@ -1,0 +1,103 @@
+{
+  "model_version": "1.0.0",
+  "best_model_name": "Random Forest",
+  "trained_at_utc": "2026-12-30T16:21:00.104609+00:00",
+  "training_duration_sec": 764.7,
+  "dataset_path": "C:\\Users\\abhis\\.gemini\\antigravity\\scratch\\customer-churn-intelligence\\data\\raw\\WA_Fn-UseC_-Telco-Customer-Churn.csv",
+  "total_records": 7043,
+  "train_records": 5634,
+  "test_records": 1409,
+  "positive_class_rate_train": 0.2654,
+  "positive_class_rate_test": 0.2654,
+  "scale_pos_weight_ratio": 2.7686,
+  "cv_folds": 5,
+  "random_state": 42,
+  "selection_criterion": "Composite CV score: 0.45 * ROC-AUC + 0.35 * PR-AUC + 0.20 * F1",
+  "best_params": {
+    "n_estimators": 300,
+    "min_samples_split": 10,
+    "min_samples_leaf": 10,
+    "max_features": "log2",
+    "max_depth": null,
+    "class_weight": "balanced_subsample"
+  },
+  "best_test_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.7665,
+    "precision": 0.5419,
+    "recall": 0.7781,
+    "f1": 0.6389,
+    "roc_auc": 0.8437,
+    "pr_auc": 0.6561,
+    "brier_score": 0.1563,
+    "log_loss": 0.4681,
+    "confusion_matrix": {
+      "tn": 789,
+      "fp": 246,
+      "fn": 83,
+      "tp": 291
+    },
+    "classification_report": {
+      "Retained (0)": {
+        "precision": 0.9048165137614679,
+        "recall": 0.7623188405797101,
+        "f1-score": 0.8274777136864184,
+        "support": 1035.0
+      },
+      "Churned (1)": {
+        "precision": 0.5418994413407822,
+        "recall": 0.7780748663101604,
+        "f1-score": 0.6388583973655324,
+        "support": 374.0
+      },
+      "accuracy": 0.7665010645848119,
+      "macro avg": {
+        "precision": 0.723357977551125,
+        "recall": 0.7701968534449353,
+        "f1-score": 0.7331680555259754,
+        "support": 1409.0
+      },
+      "weighted avg": {
+        "precision": 0.8084850836086387,
+        "recall": 0.7665010645848119,
+        "f1-score": 0.7774112663450334,
+        "support": 1409.0
+      }
+    }
+  },
+  "best_optimal_threshold": 0.5,
+  "cleaning_summary": {
+    "rows_before": 7043,
+    "rows_after": 7043,
+    "duplicates_removed": 0,
+    "missing_target_removed": 0,
+    "newly_coerced_missing": {
+      "SeniorCitizen": 0,
+      "tenure": 0,
+      "MonthlyCharges": 0,
+      "TotalCharges": 11
+    }
+  },
+  "input_features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "artifact_size_kb": 13077.8
+}
