@@ -199,3 +199,8 @@ streamlit run app.py
   - Uplift modeling & ROI-weighted threshold optimization per customer CLV.
   - Automated drift monitoring (PSI / KS tests) and scheduled retraining pipeline.
   - FastAPI REST scoring endpoint and Docker containerization for cloud deployment.
+  - 
+# Customer Churn Prediction & Retention Intelligence
+
+[🚀 View Live Project](https://customer-churn-prediction-retention-intelligence-g7etsarsnbptb.streamlit.app/)
+
